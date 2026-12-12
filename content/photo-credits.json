@@ -1,0 +1,18 @@
+{
+  "note": "All photos are from Unsplash under the free Unsplash License (not Unsplash+). Downloaded 2026-12-12 and lightly warm-graded. Replace with real Da Empathora photos as they become available.",
+  "photos": [
+    { "file": "public/images/hero.webp", "slot": "Home hero", "url": "https://unsplash.com/photos/two-smiling-women-in-a-park-vBUGdI7JAvc", "photographer": "Land O'Lakes, Inc." },
+    { "file": "public/images/about.webp", "slot": "Home who we are, About hero", "url": "https://unsplash.com/photos/two-people-holding-hands-on-table-in-comfort-aPa843frIzI", "photographer": "Priscilla Du Preez" },
+    { "file": "public/images/conference.webp", "slot": "Empowerment Conferences", "url": "https://unsplash.com/photos/a-woman-standing-in-front-of-a-crowd-holding-a-microphone-NK02ShlfWDM", "photographer": "Dámaris Azócar" },
+    { "file": "public/images/retreat.webp", "slot": "Transformational Retreats", "url": "https://unsplash.com/photos/women-forming-heart-gestures-during-daytime-tSlvoSZK77c", "photographer": "Melissa Askew" },
+    { "file": "public/images/outreach.webp", "slot": "Community Outreach", "url": "https://unsplash.com/photos/women-packing-food-bags-at-distribution-Cns0h4ypRyA", "photographer": "Ismael Paramo" },
+    { "file": "public/images/support.webp", "slot": "Support & Advocacy", "url": "https://unsplash.com/photos/two-woman-sitting-by-the-window-laughing-VpcgTEKerEQ", "photographer": "Christina @ wocintechchat.com" },
+    { "file": "public/images/mentor.webp", "slot": "Networking & Mentorship", "url": "https://unsplash.com/photos/a-group-of-women-sitting-on-a-couch-GLLeZ59t3bA", "photographer": "Iwaria Inc." },
+    { "file": "public/images/event.webp", "slot": "Special Events & Initiatives", "url": "https://unsplash.com/photos/elegant-table-setting-with-white-flowers-and-candles-5e0QQ92_y7E", "photographer": "Jonathan Borba" },
+    { "file": "public/images/ggg-hero.webp", "slot": "Grace, Glamour & Glory hero", "url": "https://unsplash.com/photos/close-up-photography-of-red-clustered-flower-xHDOokMbumY", "photographer": "Joanna Kosinska" },
+    { "file": "public/images/ggg-detail.webp", "slot": "Grace, Glamour & Glory detail", "url": "https://unsplash.com/photos/Q_a_6kTFZyg", "photographer": "Jacob Johnson" },
+    { "file": "public/images/involved.webp", "slot": "Get Involved", "url": "https://unsplash.com/photos/Zyx1bK9mqmA", "photographer": "Hannah Busing" },
+    { "file": "public/images/closing.webp", "slot": "Home closing call", "url": "https://unsplash.com/photos/QiWOG1MA9rE", "photographer": "Samuel Austin" },
+    { "file": "public/images/sunset.webp", "slot": "About story", "url": "https://unsplash.com/photos/F4sfBneAKiM", "photographer": "Noah Benjamin" }
+  ]
+}
