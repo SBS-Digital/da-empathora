@@ -64,6 +64,14 @@ export default function InitiativesPage() {
                     </li>
                   ))}
                 </ul>
+                {item.id === "outreach" && (
+                  <p className="mt-8 text-[0.95rem] text-ink-soft">
+                    Most recently: our Thanksgiving giveaway.{" "}
+                    <Link href="/#community" className="font-semibold text-burgundy-800 underline-offset-4 hover:underline">
+                      Watch the video
+                    </Link>
+                  </p>
+                )}
               </div>
             </section>
           );
