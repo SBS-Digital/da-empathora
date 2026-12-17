@@ -107,6 +107,21 @@
   }
 }
 
+/* Initiatives strip */
+.marquee-track {
+  animation: marquee 48s linear infinite;
+}
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track,
+.marquee:focus .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 /* Popup: slides up as a bottom sheet on phones, fades in on larger screens. */
 dialog.event-popup[open] {
   animation: popup-in 0.35s ease-out;
@@ -124,6 +139,18 @@ dialog.event-popup::backdrop {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .marquee-track {
+    animation: none;
+    width: auto;
+    justify-content: center;
+  }
+  .marquee-track,
+  .marquee-row {
+    flex-wrap: wrap;
+  }
+  .marquee-row[aria-hidden] {
+    display: none;
   }
   *,
   *::before,

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/Button";
 import { Eyebrow } from "@/components/Ornaments";
+import { InitiativeMarquee } from "@/components/InitiativeMarquee";
 import { PageHero } from "@/components/PageHero";
 import { initiatives } from "@/content/site";
 
@@ -22,6 +23,7 @@ export default function InitiativesPage() {
         image="/images/retreat.webp"
         alt="A group of women in a green field making heart shapes with their hands"
       />
+      <InitiativeMarquee />
 
       <nav aria-label="Initiatives" className="sticky top-20 z-20 border-b border-gold-500/25 bg-ivory/95 backdrop-blur">
         <ul className="mx-auto flex max-w-7xl gap-6 overflow-x-auto px-5 py-4 text-[0.72rem] font-semibold uppercase tracking-[0.16em] sm:px-8">

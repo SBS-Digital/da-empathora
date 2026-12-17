@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/Button";
 import { GiveawayVideo } from "@/components/GiveawayVideo";
+import { InitiativeMarquee } from "@/components/InitiativeMarquee";
 import { Eyebrow, LeafDivider } from "@/components/Ornaments";
 import { community, featuredEvent, ggg, home, initiatives, president, presidentCaption, registrationLine, values } from "@/content/site";
 
@@ -131,6 +132,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <InitiativeMarquee />
 
       {/* What we do */}
       <section className="bg-green-900 text-ivory">
