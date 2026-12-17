@@ -9,7 +9,24 @@ export const site = {
   description:
     "Da Empathora Inc. is a nonprofit organization creating spaces for compassion, empowerment, connection and transformation through conferences, retreats, community outreach and more.",
   url: "https://www.daempathora.org",
+  email: "daempathorainc@gmail.com",
+  // Clover payment link from Da Empathora. While empty, the Give section shows an interest form.
+  giveUrl: "",
 };
+
+// The President's photo and caption. Add her name here when she supplies it.
+export const president = {
+  name: "",
+  title: "President",
+  image: "/images/president.webp",
+  alt: "The President of Da Empathora Inc., seated, wearing a black lace dress and a black and gold feathered hat.",
+};
+
+export const presidentCaption = [president.name, `${president.title}, ${site.name}`]
+  .filter(Boolean)
+  .join(" · ");
+
+export const builtBy = { label: "SBS Digital LLC", url: "https://sitesbystephen.com" };
 
 export const nav = [
   { href: "/about", label: "About" },
@@ -155,6 +172,10 @@ export const about = {
     "At Da Empathora Inc., we believe that true greatness is not measured solely by personal accomplishments, but by the lives we touch, the hope we inspire and the legacy we leave behind.",
     "We are a purpose-driven nonprofit organization dedicated to empowering individuals, fostering meaningful connections, nurturing personal growth and creating opportunities for positive transformation.",
     "Through conferences, retreats, community outreach and empowerment initiatives, we create spaces where people can rediscover their worth, embrace their potential and step confidently into their purpose.",
+  ],
+  president: [
+    "Da Empathora Inc. is led by its President, who believes everyone deserves to be seen, heard, valued and supported.",
+    "Through conferences, retreats, community outreach and Grace, Glamour & Glory, she brings people together to grow, to serve and to lift one another up.",
   ],
   closing: "Your presence matters. Your purpose matters. Your impact begins here.",
   mission:

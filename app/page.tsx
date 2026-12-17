@@ -1,8 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/Button";
-import { Eyebrow, LeafDivider, Leaves } from "@/components/Ornaments";
-import { ggg, home, initiatives, values } from "@/content/site";
+import { Eyebrow, LeafDivider } from "@/components/Ornaments";
+import { ggg, home, initiatives, president, presidentCaption, values } from "@/content/site";
 
 export default function Home() {
   return (
@@ -16,7 +16,7 @@ export default function Home() {
               Where Compassion <span className="italic text-burgundy-800">Meets</span> Purpose.
             </h1>
             <p className="mt-6 max-w-md text-lg leading-relaxed text-ink-soft">{home.hero.subtitle}</p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-9 flex flex-col gap-3 sm:flex-row md:flex-col lg:flex-row">
               <ButtonLink href="/about" variant="green">
                 Discover Our Mission
               </ButtonLink>
@@ -25,23 +25,29 @@ export default function Home() {
               </ButtonLink>
             </div>
           </div>
-          <div className="relative md:col-span-6 lg:col-span-5 lg:col-start-8">
-            <Leaves className="absolute -top-10 left-1/2 z-10 h-12 w-24 -translate-x-1/2" />
-            <div className="arch relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden shadow-[0_30px_60px_-30px_rgba(14,80,49,0.45)]">
-              <Image
-                src="/images/hero.webp"
-                alt="Two smiling women sitting together in a sunny park"
-                fill
-                priority
-                sizes="(min-width: 768px) 40vw, 90vw"
-                className="object-cover object-[64%_center]"
+          <figure className="relative mx-auto w-full max-w-md md:col-span-6 lg:col-span-5 lg:col-start-8">
+            <div className="relative">
+              <div
+                className="absolute -right-4 -top-4 hidden h-full w-full rounded-[1.5rem] border border-gold-500/50 sm:block"
+                aria-hidden="true"
               />
+              <div className="relative aspect-[5/7] w-full overflow-hidden rounded-[1.5rem] shadow-[0_30px_60px_-30px_rgba(14,80,49,0.45)]">
+                <Image
+                  src={president.image}
+                  alt={president.alt}
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 448px, (min-width: 768px) 45vw, 90vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="absolute -bottom-10 -left-16 hidden rounded-2xl bg-burgundy-800 px-6 py-5 text-ivory shadow-xl lg:block">
+                <p className="font-display text-2xl italic leading-tight">Giving Hope.</p>
+                <p className="font-display text-2xl italic leading-tight text-gold-300">Changing Lives.</p>
+              </div>
             </div>
-            <div className="absolute -bottom-6 left-0 hidden rounded-2xl bg-burgundy-800 px-6 py-5 text-ivory shadow-xl sm:block md:-left-8">
-              <p className="font-display text-2xl italic leading-tight">Giving Hope.</p>
-              <p className="font-display text-2xl italic leading-tight text-gold-300">Changing Lives.</p>
-            </div>
-          </div>
+            <figcaption className="eyebrow mt-6 text-center text-burgundy-800 lg:mt-16 lg:pl-36 lg:text-left">{presidentCaption}</figcaption>
+          </figure>
         </div>
       </section>
 

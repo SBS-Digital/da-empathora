@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { ButtonLink } from "@/components/Button";
-import { LogoMark } from "@/components/Logo";
 import { Eyebrow, LeafDivider } from "@/components/Ornaments";
 import { PageHero } from "@/components/PageHero";
-import { about, home, values } from "@/content/site";
+import { about, home, president, presidentCaption, values } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -71,31 +70,27 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Founder */}
-      <section id="founder" className="bg-ivory pb-24">
+      {/* President */}
+      <section id="president" className="bg-ivory pb-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <LeafDivider className="mb-16" />
           <div className="grid items-center gap-12 md:grid-cols-12">
             <div className="md:col-span-5">
-              <div className="arch flex aspect-[4/5] w-full max-w-sm items-center justify-center bg-beige">
-                <div className="text-center">
-                  <LogoMark size={120} className="mx-auto opacity-90" />
-                  <p className="mt-6 text-[0.72rem] font-semibold uppercase tracking-[0.2em] text-ink-soft">
-                    Founder portrait to come
-                  </p>
-                </div>
+              <div className="relative mx-auto aspect-[5/7] w-full max-w-sm overflow-hidden rounded-[1.5rem] ring-1 ring-gold-500/40 ring-offset-8 ring-offset-ivory">
+                <Image
+                  src={president.image}
+                  alt={president.alt}
+                  fill
+                  sizes="(min-width: 768px) 384px, 90vw"
+                  className="object-cover"
+                />
               </div>
             </div>
             <div className="md:col-span-7">
-              <Eyebrow tone="burgundy">Meet Our Founder</Eyebrow>
-              <h2 className="display-lg mt-5 text-green-900">A message from our founder</h2>
-              <div className="mt-6 rounded-2xl border border-dashed border-gold-500/60 bg-beige/40 p-8">
-                <p className="font-display text-2xl italic text-burgundy-800">Founder biography to come.</p>
-                <p className="mt-3 text-ink-soft">
-                  This space will share our founder&rsquo;s story, the vision behind Da Empathora Inc. and a personal
-                  welcome message.
-                </p>
-              </div>
+              <Eyebrow tone="burgundy">{presidentCaption}</Eyebrow>
+              <h2 className="display-lg mt-5 text-green-900">Our President</h2>
+              <p className="mt-6 text-[1.05rem] text-ink-soft">{about.president[0]}</p>
+              <p className="mt-4 text-[1.05rem] text-ink-soft">{about.president[1]}</p>
               <div className="mt-8">
                 <ButtonLink href="/get-involved">Join the Movement</ButtonLink>
               </div>
