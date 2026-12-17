@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Eyebrow, Leaves } from "@/components/Ornaments";
-import { PreviewForm } from "@/components/PreviewForm";
-import { contactReasons } from "@/content/site";
+import { SiteForm } from "@/components/SiteForm";
+import { contactReasons, site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -24,7 +24,14 @@ export default function ContactPage() {
           <div className="mt-12 rounded-[1.5rem] bg-green-900 p-8 text-ivory">
             <Leaves className="h-8 w-16" />
             <p className="mt-5 font-display text-2xl italic">Giving Hope. Changing Lives.</p>
-            <p className="mt-3 text-[0.92rem] text-ivory/70">
+            <p className="mt-5 text-[0.92rem] text-ivory/75">Email us directly</p>
+            <a
+              href={`mailto:${site.email}`}
+              className="mt-1 inline-block break-all font-display text-xl text-gold-300 underline-offset-4 hover:underline"
+            >
+              {site.email}
+            </a>
+            <p className="mt-5 text-[0.92rem] text-ivory/70">
               Follow along for upcoming conferences, retreats, community outreach programs and opportunities to get
               involved.
             </p>
@@ -34,7 +41,8 @@ export default function ContactPage() {
           <div className="rounded-[1.5rem] bg-white p-7 shadow-[0_30px_60px_-40px_rgba(14,80,49,0.4)] ring-1 ring-gold-500/25 sm:p-10">
             <h2 className="display-md text-burgundy-800">Send a message</h2>
             <div className="mt-8">
-              <PreviewForm
+              <SiteForm
+                form="contact"
                 submitLabel="Send Message"
                 successMessage="Thank you for reaching out."
                 fields={[

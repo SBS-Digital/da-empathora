@@ -10,6 +10,8 @@ export const site = {
     "Da Empathora Inc. is a nonprofit organization creating spaces for compassion, empowerment, connection and transformation through conferences, retreats, community outreach and more.",
   url: "https://www.daempathora.org",
   email: "daempathorainc@gmail.com",
+  footerBlurb:
+    "A nonprofit organization where compassion meets purpose, empowerment inspires change and communities thrive.",
   // Clover payment link from Da Empathora. While empty, the Give section shows an interest form.
   giveUrl: "",
 };
@@ -32,9 +34,12 @@ export const nav = [
   { href: "/about", label: "About" },
   { href: "/initiatives", label: "Initiatives" },
   { href: "/grace-glamour-glory", label: "Grace, Glamour & Glory" },
+  { href: "/events", label: "Upcoming Events" },
   { href: "/get-involved", label: "Get Involved" },
   { href: "/contact", label: "Contact" },
 ];
+
+export const giveLink = { href: "/get-involved#give", label: "Give" };
 
 export const values = [
   {
@@ -187,6 +192,12 @@ export const ggg = {
   line: "A journey of rediscovery, renewal and elevation.",
   description:
     "Grace, Glamour & Glory is our signature experience for women, designed to nourish the soul, celebrate womanhood and encourage every woman to recognize her potential.",
+  queens: {
+    title: "The Three Queens",
+    intro:
+      "Three women are crowned during Grace, Glamour & Glory, chosen for their accomplishments, their character and their involvement in the community.",
+    names: ["Queen of Grace", "Queen of Glamour", "Queen of Glory"],
+  },
   themes: [
     {
       name: "Rediscovery",
@@ -219,11 +230,76 @@ export const ways = [
     name: "Partner with us",
     text: "Organizations, churches, businesses and community groups can collaborate with us to extend our reach and impact.",
   },
+];
+
+export const give = {
+  label: "Give",
+  title: "Support our work",
+  body: [
+    "Your gift helps us host conferences and retreats, reach neighbors through community outreach and create gatherings where people feel welcome.",
+    "Every gift, whatever its size, goes toward this work.",
+  ],
+  // Shown under the button when site.giveUrl is set.
+  helper: "You will be taken to our secure Clover payment page.",
+  // Shown above the interest form while site.giveUrl is empty.
+  interest: "Online giving is coming soon. Leave your name and email and we will let you know how to give.",
+};
+
+export const contactReasons = ["General", "Events", "Volunteering", "Partnership", "Media"];
+
+// Upcoming events. Dates are ISO (YYYY-MM-DD).
+// On the day registration opens, paste the Eventbrite link into registration.url:
+// the Events page, the Grace, Glamour & Glory page and the popup switch to "Reserve Your Spot".
+export type SiteEvent = {
+  id: string;
+  name: string;
+  start: string;
+  end: string;
+  datesLabel: string;
+  location: string;
+  registration: { opensOn: string; opensLabel: string; url: string };
+  href: string;
+  summary: string;
+};
+
+export const events: SiteEvent[] = [
   {
-    id: "support",
-    name: "Support our work",
-    text: "Your generosity helps us create welcoming spaces and purposeful experiences. Tell us you are interested and we will share how to give.",
+    id: "ggg-2027",
+    name: "Grace, Glamour & Glory",
+    start: "2027-06-12",
+    end: "2027-06-14",
+    datesLabel: "June 12 to 14, 2027",
+    location: "",
+    registration: { opensOn: "2027-01-15", opensLabel: "January 15, 2027", url: "" },
+    href: "/grace-glamour-glory",
+    summary:
+      "Our signature experience for women: three days to rest, reconnect and celebrate, including the crowning of the Three Queens.",
   },
 ];
 
-export const contactReasons = ["General", "Events", "Volunteering", "Partnership", "Media"];
+export const featuredEvent = events[0];
+
+export function registrationLine(e: SiteEvent) {
+  return e.registration.url
+    ? "Early-bird registration is open."
+    : `Early-bird registration opens ${e.registration.opensLabel}.`;
+}
+
+// Save-the-date artwork for the popup. Set image once the file is in public/images/.
+export const saveTheDate = {
+  image: "",
+  alt: "Save the date: Grace, Glamour & Glory, June 12 to 14, 2027",
+  heading: "Save the date",
+  line: "Early-bird registration opens January 15, 2027. Be the first to know.",
+};
+
+export const community = {
+  label: "Community Engagement",
+  title: "Thanksgiving, shared with our neighbors.",
+  body: [
+    "At Thanksgiving, volunteers and supporters packed turkeys and groceries and gave them to families in our community.",
+    "It is one of the ways we put compassion into practice, close to home.",
+  ],
+  videoLabel:
+    "Video of Da Empathora's Thanksgiving giveaway: volunteers packing turkeys and groceries for families. Captions are shown in the video.",
+};
