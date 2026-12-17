@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { nav } from "@/content/site";
+import { giveLink, nav } from "@/content/site";
 import { LogoLockup } from "./Logo";
 import { ButtonLink } from "./Button";
 
@@ -15,6 +15,8 @@ export function Header() {
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
+    if (open) document.body.dataset.menuOpen = "true";
+    else delete document.body.dataset.menuOpen;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -25,14 +27,14 @@ export function Header() {
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-5 sm:px-8">
         <LogoLockup />
 
-        <nav aria-label="Main" className="hidden items-center gap-7 xl:flex">
-          {nav.filter((i) => i.href !== "/get-involved").map((item) => {
+        <nav aria-label="Main" className="hidden items-center gap-5 xl:flex 2xl:gap-6">
+          {nav.map((item) => {
             const active = pathname === item.href;
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`text-[0.78rem] font-semibold uppercase tracking-[0.16em] transition-colors hover:text-burgundy-800 ${
+                className={`whitespace-nowrap text-[0.74rem] font-semibold uppercase tracking-[0.12em] transition-colors hover:text-burgundy-800 ${
                   active ? "text-burgundy-800" : "text-ink"
                 }`}
                 aria-current={active ? "page" : undefined}
@@ -41,8 +43,8 @@ export function Header() {
               </Link>
             );
           })}
-          <ButtonLink href="/get-involved" variant="green" size="sm">
-            Get Involved
+          <ButtonLink href={giveLink.href} variant="burgundy" size="sm">
+            {giveLink.label}
           </ButtonLink>
         </nav>
 
@@ -71,6 +73,9 @@ export function Header() {
 
       <div
         id="mobile-menu"
+        onClick={(e) => {
+          if ((e.target as HTMLElement).closest("a")) setOpen(false);
+        }}
         className={`absolute inset-x-0 top-full z-30 h-[calc(100dvh-5rem)] overflow-y-auto bg-ivory px-6 pb-10 pt-8 transition-all duration-300 xl:hidden ${
           open ? "visible opacity-100" : "invisible -translate-y-2 opacity-0"
         }`}
@@ -92,8 +97,8 @@ export function Header() {
           ))}
         </nav>
         <div className="mt-8">
-          <ButtonLink href="/get-involved" variant="green" className="w-full justify-center">
-            Get Involved
+          <ButtonLink href={giveLink.href} variant="burgundy" className="w-full justify-center">
+            {giveLink.label}
           </ButtonLink>
         </div>
         <p className="mt-10 text-center font-display text-lg italic text-green-900">Giving Hope. Changing Lives.</p>

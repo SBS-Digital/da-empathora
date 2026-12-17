@@ -22,7 +22,7 @@ export function LogoLockup({ compact = false }: { compact?: boolean }) {
         <span className="font-display text-[1.45rem] font-medium tracking-[0.08em] text-burgundy-800 sm:text-[1.6rem]">
           DA EMPATHORA
         </span>
-        <span className="mt-1 hidden font-display text-[0.92rem] italic text-green-900 sm:block">
+        <span className="mt-1 hidden font-display text-[0.92rem] italic text-green-900 sm:block xl:hidden 2xl:block">
           Giving Hope. Changing Lives.
         </span>
       </span>
