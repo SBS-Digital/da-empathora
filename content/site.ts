@@ -290,7 +290,7 @@ export const saveTheDate = {
   image: "",
   alt: "Save the date: Grace, Glamour & Glory, June 12 to 14, 2027",
   heading: "Save the date",
-  line: "Early-bird registration opens January 15, 2027. Be the first to know.",
+  line: "Early-bird registration opens January 15, 2027. Leave your name and email and we will let you know.",
 };
 
 export const community = {
