@@ -60,7 +60,7 @@ export default function AboutPage() {
         <div className="mt-14 grid gap-10 md:grid-cols-2 md:gap-x-16">
           {values.map((v, i) => (
             <div key={v.name} className="flex gap-6 border-t border-gold-500/40 pt-8">
-              <p className="font-display text-4xl text-gold-500">0{i + 1}</p>
+              <p className="font-display text-4xl text-gold-700">0{i + 1}</p>
               <div>
                 <h3 className="text-3xl text-burgundy-800">{v.name}</h3>
                 <p className="mt-3 text-ink-soft">{v.long}</p>

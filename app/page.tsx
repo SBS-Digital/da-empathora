@@ -39,6 +39,7 @@ export default function Home() {
                   alt={president.alt}
                   fill
                   priority
+                  fetchPriority="high"
                   sizes="(min-width: 1024px) 448px, (min-width: 768px) 45vw, 90vw"
                   className="object-cover"
                 />
@@ -125,7 +126,7 @@ export default function Home() {
         <div className="mt-14 grid gap-px overflow-hidden rounded-[1.5rem] border border-gold-500/30 bg-gold-500/30 sm:grid-cols-2 lg:grid-cols-4">
           {values.map((v, i) => (
             <div key={v.name} className="bg-ivory p-8 lg:p-9">
-              <p className="font-display text-5xl text-gold-500">0{i + 1}</p>
+              <p className="font-display text-5xl text-gold-700">0{i + 1}</p>
               <h3 className="mt-5 text-3xl text-burgundy-800">{v.name}</h3>
               <p className="mt-3 text-[0.95rem] text-ink-soft">{v.short}</p>
             </div>
