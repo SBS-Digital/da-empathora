@@ -1,25 +1,36 @@
 # Da Empathora Inc. website
 
-Marketing site for Da Empathora Inc. ("Giving Hope. Changing Lives."). Built by SBS Digital LLC.
+Website for Da Empathora Inc. ("Giving Hope. Changing Lives."), live at https://www.daempathora.org. Built by [SBS Digital LLC](https://sitesbystephen.com).
 
-- Next.js (App Router) + Tailwind CSS v4, fully static.
+- Next.js (App Router) + Tailwind CSS v4. Pages are static; one server route (`/api/submit`) handles forms.
 - Fonts: Cormorant Garamond (headings) and Montserrat (body), self-hosted via Fontsource.
-- Brand colors (sampled from the logo): green `#0E5031`, burgundy `#6B0F26`, gold `#CC9E53`, ivory `#FAF7F0`, beige `#EDE5D4`.
+- Brand colors: green `#0E5031`, burgundy `#6B0F26`, gold `#CC9E53`, ivory `#FAF7F0`, beige `#EDE5D4`. The footer uses deep magenta `#8A1253`.
 
-## Editing content
+## Pages
 
-All copy lives in `content/site.ts`. Photo sources are listed in `content/photo-credits.json` (free Unsplash License).
+Home, About, Initiatives, Grace Glamour & Glory, Upcoming Events (`/events`), Get Involved (with the Give section at `/get-involved#give`), Contact, Privacy Policy, Terms of Service.
 
-`isPreview` in `content/site.ts` controls the preview banner, `noindex`, the blocking `robots.txt` and the "forms are not live" notes. Set it to `false` at launch.
+## Common edits (all in `content/site.ts`)
 
-## Before launch
+| To do this | Change |
+| --- | --- |
+| Turn on online giving | Paste the Clover payment link into `site.giveUrl` |
+| Open event registration | Paste the Eventbrite link into the event's `registration.url`. The Events page, GGG page and popup switch to "Reserve Your Spot". |
+| Add the President's name | `president.name` |
+| Use the save-the-date image in the popup | Put the file at `public/images/save-the-date.webp` and set `saveTheDate.image` to `/images/save-the-date.webp` |
+| Take the site out of preview | `isPreview = false` (removes the banner, `noindex` and the blocking `robots.txt`) |
 
-- Founder portrait and biography (About page placeholder)
-- Contact email/phone and social links
-- Live form handling (forms currently validate and show success but send nothing)
-- Giving setup, confirmed nonprofit/tax status wording
-- Grace, Glamour & Glory dates, location and registration
-- Vector logo files from the designer (current mark is traced from a JPEG)
+Other copy also lives in `content/site.ts`. Reworded lines from the December 2026 pass are listed in `docs/copy-changes.md`. Photo and video sources are in `content/photo-credits.json`.
+
+## Forms
+
+Every form posts to `/api/submit`, which checks the entry (honeypot field, at least 3 seconds on the page, required fields), saves it in Supabase through the `da_empathora_submit` database function, and emails an alert through Resend. The database function allows 5 entries per visitor per 10 minutes and keeps one signup per email per list. The website's key can only call that function; it cannot read the table.
+
+- SQL: `supabase/migrations/`
+- Form ids and rules: `lib/forms.ts`
+- Environment variables: see `.env.example`. Set real values only in Vercel. This repository is public: never commit keys.
+
+To read entries, open the `da_empathora_submissions` table in the Supabase dashboard.
 
 ## Develop
 
@@ -27,3 +38,5 @@ All copy lives in `content/site.ts`. Photo sources are listed in `content/photo-
 npm install
 npm run dev
 ```
+
+`npm run lint` type-checks; run it and `npm run build` before pushing. Vercel deploys every push to `main`.
