@@ -141,7 +141,7 @@ export default function Home() {
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
               <Eyebrow tone="light">What We Do</Eyebrow>
-              <h2 className="display-lg mt-5 max-w-xl">Many paths to one purpose: lifting people up.</h2>
+              <h2 className="display-lg mt-5 max-w-xl">Six ways we serve.</h2>
             </div>
             <ButtonLink href="/initiatives" variant="outline-light">
               All Initiatives

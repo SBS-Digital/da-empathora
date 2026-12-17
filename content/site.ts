@@ -11,7 +11,7 @@ export const site = {
   url: "https://www.daempathora.org",
   email: "daempathorainc@gmail.com",
   footerBlurb:
-    "A nonprofit organization where compassion meets purpose, empowerment inspires change and communities thrive.",
+    "A nonprofit organization bringing people together through conferences, retreats and community outreach.",
   // Clover payment link from Da Empathora. While empty, the Give section shows an interest form.
   giveUrl: "",
 };
@@ -78,7 +78,7 @@ export const initiatives: Initiative[] = [
     id: "conferences",
     name: "Empowerment Conferences",
     summary:
-      "Bringing people together to inspire, educate, motivate and encourage personal and professional growth.",
+      "Speakers and honest conversation that help people grow, personally and professionally.",
     expect: [
       "Inspiring speakers and honest conversations",
       "Learning that supports personal and professional growth",
@@ -130,7 +130,7 @@ export const initiatives: Initiative[] = [
     id: "mentorship",
     name: "Networking & Mentorship",
     summary:
-      "Building meaningful relationships, fostering collaboration and creating supportive environments where people can thrive.",
+      "Relationships with people who can encourage you, open doors and walk alongside you as you grow.",
     expect: [
       "Relationships built on trust and shared purpose",
       "Collaboration across backgrounds and experience",
@@ -143,7 +143,7 @@ export const initiatives: Initiative[] = [
     id: "events",
     name: "Special Events & Initiatives",
     summary:
-      "Hosting impactful programs and experiences that celebrate purpose, promote unity and inspire positive change.",
+      "Celebrations and programs that bring the community together around a shared purpose.",
     expect: [
       "Gatherings that celebrate purpose",
       "Programs that bring the community together",
@@ -158,11 +158,11 @@ export const home = {
   hero: {
     label: "Da Empathora Inc.",
     title: "Where Compassion Meets Purpose.",
-    subtitle: "Empowering lives. Inspiring hope. Transforming communities.",
+    subtitle: "We bring people together to grow, to heal and to lift up their communities.",
   },
   intro: {
     label: "Who We Are",
-    title: "More than an organization. A movement of compassion.",
+    title: "A community built on compassion.",
     body: [
       "At Da Empathora Inc., we believe everyone deserves to be seen, heard, valued, supported and empowered to reach their fullest potential.",
       "Through a range of initiatives, we create meaningful experiences, provide support, inspire personal growth and work to make a lasting difference in the lives of individuals, families and communities.",
@@ -175,8 +175,8 @@ export const home = {
 export const about = {
   story: [
     "At Da Empathora Inc., we believe that true greatness is not measured solely by personal accomplishments, but by the lives we touch, the hope we inspire and the legacy we leave behind.",
-    "We are a purpose-driven nonprofit organization dedicated to empowering individuals, fostering meaningful connections, nurturing personal growth and creating opportunities for positive transformation.",
-    "Through conferences, retreats, community outreach and empowerment initiatives, we create spaces where people can rediscover their worth, embrace their potential and step confidently into their purpose.",
+    "We are a nonprofit organization that helps people grow, brings them together and opens doors to real change in their lives.",
+    "Through conferences, retreats and community outreach, we create places where people remember what they are worth and find the courage to pursue their purpose.",
   ],
   president: [
     "Da Empathora Inc. is led by its President, who believes everyone deserves to be seen, heard, valued and supported.",
