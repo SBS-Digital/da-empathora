@@ -1,5 +1,5 @@
 // All site copy lives here so edits are one-file changes.
-// Anything not yet confirmed by Da Empathora is left out or marked "to come".
+// Anything not yet confirmed by Da Empathora is left out until it is.
 
 export const isPreview = true;
 
