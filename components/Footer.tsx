@@ -12,7 +12,7 @@ const legal = [
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="relative overflow-hidden bg-magenta-800 text-ivory">
+    <footer className="relative overflow-hidden bg-green-950 text-ivory">
       <Leaves className="pointer-events-none absolute -right-10 -top-6 h-64 w-[32rem] opacity-[0.06]" />
       <div className="relative mx-auto grid max-w-7xl gap-12 px-5 py-16 sm:px-8 md:grid-cols-12 md:py-20">
         <div className="md:col-span-5">

@@ -4,7 +4,7 @@ Website for Da Empathora Inc. ("Giving Hope. Changing Lives."), live at https://
 
 - Next.js (App Router) + Tailwind CSS v4. Pages are static; one server route (`/api/submit`) handles forms.
 - Fonts: Cormorant Garamond (headings) and Montserrat (body), self-hosted via Fontsource.
-- Brand colors: green `#0E5031`, burgundy `#6B0F26`, gold `#CC9E53`, ivory `#FAF7F0`, beige `#EDE5D4`. The footer uses deep magenta `#8A1253`.
+- Brand colors: green `#0E5031`, burgundy `#6B0F26`, gold `#CC9E53`, ivory `#FAF7F0`, beige `#EDE5D4`.
 
 ## Pages
 
