@@ -80,6 +80,27 @@
   .arch {
     border-radius: 999px 999px 1.25rem 1.25rem;
   }
+  .legal h2 {
+    margin-top: 2.5rem;
+    font-size: 1.75rem;
+    color: var(--color-burgundy-800);
+  }
+  .legal p,
+  .legal ul {
+    margin-top: 1rem;
+  }
+  .legal ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+  }
+  .legal li + li {
+    margin-top: 0.4rem;
+  }
+  .legal a {
+    color: var(--color-burgundy-800);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
   .grain {
     background-image: radial-gradient(rgba(204, 158, 83, 0.09) 1px, transparent 1px);
     background-size: 18px 18px;
