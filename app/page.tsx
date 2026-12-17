@@ -1,8 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/Button";
+import { GiveawayVideo } from "@/components/GiveawayVideo";
 import { Eyebrow, LeafDivider } from "@/components/Ornaments";
-import { ggg, home, initiatives, president, presidentCaption, values } from "@/content/site";
+import { community, featuredEvent, ggg, home, initiatives, president, presidentCaption, registrationLine, values } from "@/content/site";
 
 export default function Home() {
   return (
@@ -48,6 +49,34 @@ export default function Home() {
             </div>
             <figcaption className="eyebrow mt-6 text-center text-burgundy-800 lg:mt-16 lg:pl-36 lg:text-left">{presidentCaption}</figcaption>
           </figure>
+        </div>
+      </section>
+
+      {/* Community engagement */}
+      <section id="community" className="scroll-mt-24 bg-ivory">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 sm:px-8 md:grid-cols-12 md:pb-28">
+          <div className="md:col-span-6 md:col-start-2">
+            <Eyebrow tone="burgundy">{community.label}</Eyebrow>
+            <h2 className="display-lg mt-5 text-green-900">{community.title}</h2>
+            {community.body.map((p) => (
+              <p key={p} className="mt-5 text-ink-soft">
+                {p}
+              </p>
+            ))}
+            <Link
+              href="/initiatives#outreach"
+              className="mt-8 inline-flex items-center gap-2 text-[0.78rem] font-semibold uppercase tracking-[0.18em] text-burgundy-800 transition-all hover:gap-3"
+            >
+              About our community outreach <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+          <div className="mx-auto w-full max-w-[280px] md:col-span-4 md:col-start-8 md:max-w-[320px]">
+            <GiveawayVideo
+              src="/video/thanksgiving-giveaway.mp4"
+              poster="/video/thanksgiving-giveaway-poster.webp"
+              label={community.videoLabel}
+            />
+          </div>
         </div>
       </section>
 
@@ -153,6 +182,10 @@ export default function Home() {
               Grace, Glamour <span className="text-gold-300">&amp;</span> Glory
             </h2>
             <p className="mt-5 font-display text-2xl italic text-gold-300">{ggg.line}</p>
+            <p className="mt-6 inline-flex rounded-full border border-gold-300/50 px-5 py-2 text-[0.78rem] font-semibold uppercase tracking-[0.16em] text-ivory">
+              <time dateTime={featuredEvent.start}>{featuredEvent.datesLabel}</time>
+            </p>
+            <p className="mt-3 text-[0.9rem] text-ivory/80">{registrationLine(featuredEvent)}</p>
             <p className="mt-5 max-w-md text-ivory/80">{ggg.description}</p>
             <div className="mt-9">
               <ButtonLink href="/grace-glamour-glory" variant="light">
