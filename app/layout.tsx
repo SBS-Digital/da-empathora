@@ -39,11 +39,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        {isPreview && (
-          <div className="bg-burgundy-800 px-4 py-2 text-center text-[0.72rem] font-medium tracking-[0.08em] text-ivory">
-            Preview for review. Not the final site.
-          </div>
-        )}
         <Header />
         <main id="main">{children}</main>
         <Footer />

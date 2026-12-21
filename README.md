@@ -18,7 +18,7 @@ Home, About, Initiatives, Grace Glamour & Glory, Upcoming Events (`/events`), Ge
 | Open event registration | Paste the Eventbrite link into the event's `registration.url`. The Events page, GGG page and popup switch to "Reserve Your Spot". |
 | Add the President's name | `president.name` |
 | Use the save-the-date image in the popup | Put the file at `public/images/save-the-date.webp` and set `saveTheDate.image` to `/images/save-the-date.webp` |
-| Take the site out of preview | `isPreview = false` (removes the banner, `noindex` and the blocking `robots.txt`) |
+| Take the site out of preview | `isPreview = false` (removes `noindex` and the blocking `robots.txt`; the preview banner was removed on December 20, 2026) |
 
 Other copy also lives in `content/site.ts`. Reworded lines from the December 2026 pass are listed in `docs/copy-changes.md`. Photo and video sources are in `content/photo-credits.json`.
 
