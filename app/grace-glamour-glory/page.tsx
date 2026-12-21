@@ -8,7 +8,7 @@ import { featuredEvent, ggg, registrationLine } from "@/content/site";
 export const metadata: Metadata = {
   title: "Grace, Glamour & Glory",
   description:
-    "Grace, Glamour & Glory: a journey of rediscovery, renewal and elevation for women. June 12 to 14, 2027.",
+    "Grace, Glamour & Glory: a journey of rediscovery, renewal and elevation for women. June 25 to 27, 2027.",
 };
 
 export default function GGGPage() {

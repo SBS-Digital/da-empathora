@@ -8,7 +8,7 @@ import { community, events, registrationLine } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Upcoming Events",
-  description: "Upcoming events from Da Empathora Inc., including Grace, Glamour & Glory, June 12 to 14, 2027.",
+  description: "Upcoming events from Da Empathora Inc., including Grace, Glamour & Glory, June 25 to 27, 2027.",
 };
 
 export default function EventsPage() {

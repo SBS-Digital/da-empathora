@@ -266,9 +266,9 @@ export const events: SiteEvent[] = [
   {
     id: "ggg-2027",
     name: "Grace, Glamour & Glory",
-    start: "2027-06-12",
-    end: "2027-06-14",
-    datesLabel: "June 12 to 14, 2027",
+    start: "2027-06-25",
+    end: "2027-06-27",
+    datesLabel: "June 25 to 27, 2027",
     location: "",
     registration: { opensOn: "2027-01-15", opensLabel: "January 15, 2027", url: "" },
     href: "/grace-glamour-glory",
@@ -288,7 +288,7 @@ export function registrationLine(e: SiteEvent) {
 // Save-the-date artwork for the popup. Set image once the file is in public/images/.
 export const saveTheDate = {
   image: "",
-  alt: "Save the date: Grace, Glamour & Glory, June 12 to 14, 2027",
+  alt: "Save the date: Grace, Glamour & Glory, June 25 to 27, 2027",
   heading: "Save the date",
   line: "Early-bird registration opens January 15, 2027. Leave your name and email and we will let you know.",
 };
